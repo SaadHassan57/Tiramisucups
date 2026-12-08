@@ -113,7 +113,7 @@ card block and its line in `CONFIG.flavours`.
 
 ## Roman Urdu quick start
 
-1. `script.js` kholein aur `whatsapp: "923001234567"` mein apna number likhein
+1. `script.js` kholein aur ` mein apna number likhein
    (`+` ya `0` ke baghair, jaise `0300 1234567` → `923001234567`). Footer ka
    `+92 300 1234567` bhi `index.html` mein badal lein.
 2. Flavours, prices aur ingredient list `index.html` ke menu cards mein edit karein —
