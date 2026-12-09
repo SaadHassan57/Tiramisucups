@@ -13,12 +13,8 @@ const CONFIG = {
      shows the flavours, and this list drives the order form, totals and the
      WhatsApp message. `swatch` is the little colour dot in the form. */
   flavours: [
-    { id: "chocolate", name: "Chocolate Cup",     price: 450, swatch: ["#5B2B12", "#2F1509"] },
-    { id: "coconut",   name: "Coconut Cup",       price: 450, swatch: ["#FBF1DF", "#D9BC90"] },
-    { id: "espresso",  name: "Espresso Classic",  price: 450, swatch: ["#6B4226", "#3A2113"] },
-    { id: "hazelnut",  name: "Hazelnut Praline",  price: 500, swatch: ["#A9764A", "#5E3E22"] },
-    { id: "mango",     name: "Mango Cup",         price: 500, swatch: ["#F7C86A", "#E29A2B"] },
-    { id: "pistachio", name: "Pistachio Rose",    price: 550, swatch: ["#B7CB8A", "#7E9B52"] }
+    { id: "chocolate", name: "Chocolate Cup", price: 450, swatch: ["#5B2B12", "#2F1509"] },
+    { id: "coconut",   name: "Coconut Cup",   price: 450, swatch: ["#FBF1DF", "#D9BC90"] }
   ]
 };
 

@@ -424,8 +424,10 @@ svg[viewBox] { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linec
 /* ── menu / flavours ─────────────────────────────────────────── */
 .flavour-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1rem, 2vw, 1.45rem);
+  max-width: 940px;
+  margin-inline: auto;
 }
 
 .flavour-card {
@@ -457,6 +459,7 @@ svg[viewBox] { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linec
 /* topping · cream · sponge · cream · sponge · base */
 .pal-chocolate { --c1:#33180B; --c2:#EFDCC0; --c3:#58301A; --c4:#F6E8D0; --c5:#6B3B20; --c6:#C08A4E; --accent:#58301A; }
 .pal-coconut   { --c1:#C99C63; --c2:#FDF4E4; --c3:#E0C49A; --c4:#FFFBF2; --c5:#E7D2B1; --c6:#FFFFFF; --accent:#B08048; }
+/* extra palettes — ready for future flavours (add a .flavour-card with the class) */
 .pal-espresso  { --c1:#3A2113; --c2:#EFDAB8; --c3:#6B4226; --c4:#FFF6E6; --c5:#7A4B2B; --c6:#D9A96A; --accent:#6B4226; }
 .pal-hazelnut  { --c1:#6B4A2A; --c2:#F4E3C8; --c3:#8A5A32; --c4:#FBF0DC; --c5:#A9764A; --c6:#E0B57F; --accent:#8A5A32; }
 .pal-mango     { --c1:#E8A33D; --c2:#FDF2D8; --c3:#F6C25E; --c4:#FFF9EC; --c5:#EED9A8; --c6:#F7D795; --accent:#C9871F; }
@@ -520,6 +523,14 @@ svg[viewBox] { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linec
   white-space: nowrap;
 }
 .flavour-price .cur { font-size: .72em; font-weight: 500; color: var(--muted); margin-right: .1em; }
+
+.flavour-note {
+  margin: .7rem 0 0;
+  font-size: .9rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: rgba(64, 34, 20, .74);
+}
 
 .ingredients {
   display: grid;
@@ -1117,7 +1128,6 @@ a.foot-qr:hover span { color: rgba(246, 231, 206, .8); }
 .story-grid > *, .order-grid > *, .faq-wrap > *, .steps-grid > *, .foot-grid > * { min-width: 0; }
 
 @media (max-width: 1080px) {
-  .flavour-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .craft-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem 2.4rem; }
   .foot-grid { grid-template-columns: 1.4fr 1fr 1fr; }
   .foot-col:last-child { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: center; gap: .5rem 1.6rem; }

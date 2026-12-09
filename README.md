@@ -40,34 +40,30 @@ leading `0` — e.g. `923001234567` for `0300 1234567`.
 Every WhatsApp button (floating button, hero, footer, order form) uses this value, so you
 only change it in one place.
 
-## 2. The menu (six signature flavours)
+## 2. The menu (two signature flavours)
 
 | # | Flavour | Price |
 | --- | --- | --- |
 | 1 | Chocolate Cup — dark cocoa · espresso sponge · mascarpone | Rs. 450 |
 | 2 | Coconut Cup — toasted coconut · vanilla sponge · mascarpone | Rs. 450 |
-| 3 | Espresso Classic — espresso sponge · mascarpone · cocoa dust | Rs. 450 |
-| 4 | Hazelnut Praline — hazelnut cream · praline crunch · mascarpone | Rs. 500 |
-| 5 | Mango Cup — chaunsa mango · vanilla sponge · mascarpone | Rs. 500 |
-| 6 | Pistachio Rose — pistachio cream · rose petals · soft sponge | Rs. 550 |
 
 Two places describe the menu, and they must agree on the **`id`**:
 
 1. **`index.html`** → the `.flavour-card` blocks in the Menu section (what visitors read:
-   kicker, name, three ingredients, price, `data-flavour="id"`).
+   kicker, name, description, three ingredients, price, `data-flavour="id"`).
 2. **`script.js` → `CONFIG.flavours`** → drives the order form rows, the running total,
    the minimum-order check and the WhatsApp message text.
 
-**Add a flavour:** copy one `.flavour-card` block in `index.html`, change the text and
+**Add a flavour later:** copy one `.flavour-card` block in `index.html`, change the text and
 `data-flavour`, then add a matching line to `CONFIG.flavours`:
 
 ```js
 { id: "biscoff", name: "Biscoff Cup", price: 500, swatch: ["#D8A25B", "#8A5124"] }
 ```
 
-Use a new `pal-*` class on the card (copy an existing one in `styles.css` and change the
-six `--c1 … --c6` colours) to give it its own layer band. **Remove a flavour:** delete the
-card block and its line in `CONFIG.flavours`.
+Use a `pal-*` class on the card for its layer band — `pal-espresso`, `pal-hazelnut`,
+`pal-mango` and `pal-pistachio` are already defined in `styles.css`, ready to use.
+**Remove a flavour:** delete the card block and its line in `CONFIG.flavours`.
 
 ## 3. Other things to personalise
 
@@ -113,7 +109,7 @@ card block and its line in `CONFIG.flavours`.
 
 ## Roman Urdu quick start
 
-1. `script.js` kholein aur ` mein apna number likhein
+1. `script.js` kholein aur `whatsapp: "923001234567"` mein apna number likhein
    (`+` ya `0` ke baghair, jaise `0300 1234567` → `923001234567`). Footer ka
    `+92 300 1234567` bhi `index.html` mein badal lein.
 2. Flavours, prices aur ingredient list `index.html` ke menu cards mein edit karein —
